@@ -1,0 +1,17 @@
+# Extra sections shown on /resume only, after Experience.
+- title: Open source, patents and writing
+  items:
+    - "<b>PyMC:</b> implemented <a href=\"https://docs.pymc.io/notebooks/bayesian_neural_network_with_sgfs.html\">Stochastic Gradient Fisher Scoring</a> (scalable stochastic-gradient MCMC) and constant SGD as approximate Bayesian inference. Both merged, 2017."
+    - "<b>TensorFlow:</b> proposed batch renormalisation for the batch-norm layer and a fix to the log-uniform candidate sampler (2016&ndash;17)."
+    - "<b>Apache Superset:</b> built the histogram chart, shipped in v0.11.0."
+    - "<b>Patents:</b> <a href=\"https://patents.google.com/patent/US11017906B2/en\">US 11,017,906 B2</a> and <a href=\"https://patents.google.com/patent/US11742093B2/en\">US 11,742,093 B2</a>, sole inventor. Co-inventor on US 2019/0005410 A1."
+    - "<b>Book:</b> <i>Apache Superset Quick Start Guide</i>, Packt, 2018, sole author."
+- title: Research
+  items:
+    - "Mechanistic models of decision-making: an ODE model of cell-fate decisions in <i>B. subtilis</i> (IIT Guwahati, first author). A <a href=\"http://2012.igem.org/Team:Wisconsin-Madison/modeling\">kinetic pathway model</a> at UW&ndash;Madison (iGEM 2012 Gold). Stochastic spatial simulation at the University of Cambridge."
+    - "Now: Bayesian analysis of activations across layers and training, to measure how much of a model's reasoning is associative versus causal."
+- title: Skills
+  items:
+    - "<b>Languages:</b> Python, C++, Rust, Zig."
+    - "<b>ML:</b> PyTorch, vLLM, ONNX, TensorFlow. Vision-language models, distillation, RL environments with verifiable rewards, detection, tracking, 3D reconstruction."
+    - "<b>Hardware:</b> multi-GPU workstation builds, NVIDIA Jetson, Intel RealSense depth cameras, hands-on electronics."

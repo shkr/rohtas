@@ -35,6 +35,19 @@ layout: default
 
       </header>
 
+      {% if site.data.about.resume_summary %}
+      <!-- begin Summary -->
+      <section class="content-section">
+        <header class="section-header">
+          <h2>Summary</h2>
+        </header>
+        <div class="resume-item">
+          <p class="resume-item-copy">{{ site.data.about.resume_summary }}</p>
+        </div>
+      </section>
+      <!-- end Summary -->
+      {% endif %}
+
       {% if site.data.about.resume_section_experience %}
       <!-- begin Experience -->
       <section class="content-section">
@@ -55,6 +68,21 @@ layout: default
       <!-- end Experience -->
       {% endif %}
 
+
+      {% for section in site.data.resume_sections %}
+      <section class="content-section">
+        <header class="section-header">
+          <h2>{{ section.title }}</h2>
+        </header>
+        <div class="resume-item">
+          <ul class="resume-item-list">
+            {% for item in section.items %}
+            <li>{{ item }}</li>
+            {% endfor %}
+          </ul>
+        </div>
+      </section>
+      {% endfor %}
 
       {% if site.data.about.resume_section_education %}
       <!-- begin Education -->
@@ -83,48 +111,6 @@ layout: default
       <!-- end Education -->
       {% endif %}
 
-
-      {% if site.data.about.resume_section_projects %}
-      <!-- begin Projects -->
-      <section class="content-section">
-        <header class="section-header">
-          <h2>Projects</h2>
-        </header>
-
-        {% for project in site.data.projects %}
-        <div class="resume-item" itemscope itemtype="http://schema.org/CreativeWork">
-          <meta itemprop="creator" content="{{ site.data.about.resume_name }}" itemtype="http://schema.org/Person" />
-          <h3 class="resume-item-title" itemprop="name">{% if project.url %}<a href="{{ project.url }}" itemprop="url">{{ project.project }}</a>{% else %}{{ project.project }}{% endif %}</h3>
-          {% if project.duration and project.role %}
-          <h4 class="resume-item-details" itemprop="description">{{ project.role }}  &bull; {{ project.duration }}</h4>
-          {% endif %}
-          <p class="resume-item-copy">{{ project.description }}</p>
-        </div>
-        {% endfor %}
-
-      </section>
-      <!-- end Projects -->
-      {% endif %}
-
-      {% if site.data.about.resume_section_interests %}
-      <!-- begin Interests -->
-      <section class="content-section">
-
-        <header class="section-header">
-          <h2>Interests</h2>
-        </header>
-
-        <div class="resume-item">
-          <ul class="resume-item-list">
-            {% for interest in site.data.interests %}
-            <li>{{ interest.description }}</li>
-            {% endfor %}
-          </ul>
-        </div>
-
-      </section>
-      <!-- end Interests -->
-      {% endif %}
 
       {% if site.data.about.resume_print_social_links %}
       <!-- begin Print Social Links -->

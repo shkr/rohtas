@@ -1,21 +1,50 @@
-# Jobs
-# Amino Inc
-- company: <a href="https://hypertrack.com">Hypertrack Inc</a>
+# Jobs. Shown on both /resume and /about.
+- company: <a href="https://www.hedwigai.com">HedwigAI</a>
+  position: Founder &amp; Chief AI Officer
+  duration: 2024 &mdash; present
+  list: >-
+    <ul class="resume-item-list">
+    <li><b>Streaming video-language system.</b> A natively multimodal 9B model (Qwen3.5, served with vLLM) watches live industrial camera streams. It keeps a running log, raises alerts, answers questions and gives pass/fail verdicts. Runs on-site on a 2&times; RTX 3090 box at 2.2&ndash;2.9 s per 3-second window.</li>
+    <li><b>Deployments become training data.</b> The same code replays labeled recordings as an RL environment with verifiable rewards.</li>
+    <li><b>Fixing grounding failures with mechanism, not prompts.</b> The model asserted things it could not see, such as a bare head when the head was out of frame. I added a full-resolution second look with a per-person bounding-box question. A ticket is filed only when the geometry agrees. This rejected every known false alarm.</li>
+    <li>Deploy vision and language models for clients in power generation, aviation and e-commerce, and distil them into small decision models. A router sends each call to a distilled model or a frontier LLM to cut inference cost.</li>
+    <li>Built a system of record for AI agents, served through an MCP server listed in Claude's Connectors Directory.</li>
+    </ul>
+
+- company: RadiusAI
+  position: Chief Data Scientist
+  duration: October, 2019 &mdash; April, 2023
+  list: >-
+    <ul class="resume-item-list">
+    <li>Led data science for enterprise computer vision in retail operations. Transformers, CNNs, RNNs and autoencoders for object detection. Multi-object tracking with discrete optimisation. 3D reconstruction.</li>
+    <li>Joined as Principal Data Scientist (April &ndash; October, 2019).</li>
+    </ul>
+
+- company: <a href="https://hypertrack.com">HyperTrack</a>
   position: Lead Data Scientist
-  duration: August, 2018 &mdash; February, 2019
-  summary: I worked on data pipelines and algorithms to make accurate and descriptive stories out of workforce movement. I wrote about <a href="https://www.linkedin.com/pulse/reducing-on-demand-delivery-time-activity-data-shashank-shekhar/">Reducing on-demand delivery time with activity data</a>. Some of my projects,
-  list: <ul class="resume-item-list"><li>Places of interest identification - Designed and implemented a highly scalable pipeline to process GPS data from 5000+ devices and identify places of interest such as home and work for each device using scala, elasticsearch, cron utils, docker and kubernetes</li><li>Transit Classification - designed and implemented an algorithm to classify route taken by device into mode of transportation - subway, car, flight, ferry</li><li>Delivery Trip Activity Segmentation - designed and implemented an algorithm to segment delivery trip into pickup, parking, walking, dropping off and delivery</li>
-  details:
-# Amino Inc
-- company: <a href="https://amino.com">Amino Inc</a>
+  duration: September, 2018 &mdash; February, 2019
+  list: >-
+    <ul class="resume-item-list">
+    <li>Delivery-trip activity segmentation: split each trip into pickup, parking, walking and drop-off from phone motion and activity-sensor data. Wrote <a href="https://www.linkedin.com/pulse/reducing-on-demand-delivery-time-activity-data-shashank-shekhar/"><i>Reducing on-demand delivery time with activity data</i></a>.</li>
+    <li>Transport-mode classification (subway, car, flight, ferry) from device routes.</li>
+    <li>Scalable pipeline finding places of interest, such as home and work, from the GPS traces of more than 5,000 devices (Scala, Elasticsearch, Docker, Kubernetes).</li>
+    </ul>
+
+- company: <a href="https://amino.com">Amino, Inc.</a>
   position: Data Scientist
   duration: April, 2016 &mdash; August, 2018
-  summary: I worked on algorithms and data pipelines for the cost transparency tool. I lead development of multiple machine learning models in a 3-4 data science team. I was the technical lead on a project partnership between Amino and <a href="https://en.wikipedia.org/wiki/Aon_(company)">Aon</a>. I collaborated with senior actuaries and consultants who have had extensive experience in the health benefits space. I have written about my work on <a href="https://www.linkedin.com/pulse/demystifying-healthcare-costs-canonical-episodes-care-shekhar/">Demystifying healthcare costs with canonical episodes of care</a> and <a href="https://amino.com/blog/how-deep-learning-can-help-us-understand-physician-specialties-from-billions-of-insurance-claims/">How deep learning can help us understand physician specialties from billions of insurance claims</a>. Some of my projects,
-  list: <ul class="resume-item-list"><li>Facility Cost Ratings - Designed and implemented the pipeline to calculate a expensiveness rating on a scale of 0 to 1. For thousands of medical facilities, each from a robust regression analysis of their price data across all services</li>
-  details:
-# Lumiata Inc
+  list: >-
+    <ul class="resume-item-list">
+    <li>Led development of machine-learning models for the cost-transparency product in a data science team of 3&ndash;4. Multimodal Bayesian prediction on national healthcare claims (<a href="https://www.linkedin.com/pulse/demystifying-healthcare-costs-canonical-episodes-care-shekhar/">the canonical-episodes method</a>). Sole inventor on two granted US patents from this work.</li>
+    <li>Technical lead on Amino's partnership with Aon, working with senior actuaries and benefits consultants.</li>
+    <li><a href="https://amino.com/blog/how-deep-learning-can-help-us-understand-physician-specialties-from-billions-of-insurance-claims/">Deep learning on billions of insurance claims</a> to infer physician specialties. Facility cost ratings from robust regression across thousands of facilities.</li>
+    </ul>
+
 - company: <a href="https://lumiata.com">Lumiata</a>
-  position: Lead Data Engineer
-  duration:  July, 2014 &mdash; March, 2016
-  summary: I lead multiple projects in a team of 5-7 data engineers. I worked as a lead engineer on the design and implementation of the claims data pipeline. It ran graph algorithms on billions of claim files ingested from ftp, fhir server or REST API. We built this on a <a href="https://mesosphere.com/blog/smack-stack-new-lamp-stack/">SMACK stack</a>. Some of my projects,
-  list:  <ul class="resume-item-list"><li>HCC Coding and Reimbursement Model - Implemented a parser in scala which extracted decision rules from csvs and excel files provided online by Dept. of Human Health Services to implement a crosswalk from patient information to a coding scheme (HCC) used to estimate annual expenditure on medicare enrollees</li><li>Drug Profiles - A data mining project to design a knowledge graph on RXNORM entities with data fields such as dosing, related diagnosis, side effects and code morbities as attributes within a drug node from multiple online sources. I worked in collaboration with a pharmacist, used python for web scraping and elastic search as the database.</li></ul>
+  position: Data Scientist, then Lead Data Engineer
+  duration: July, 2014 &mdash; April, 2016
+  list: >-
+    <ul class="resume-item-list">
+    <li>Led projects in a team of 5&ndash;7 data engineers from January, 2015. Lead engineer on the claims pipeline, which ran graph algorithms on billions of claim files (Spark, Mesos, Akka, Cassandra, Kafka).</li>
+    <li>Medical knowledge graphs and risk models on FHIR health data, including an HCC risk-coding model built from CMS rules.</li>
+    </ul>
