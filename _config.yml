@@ -40,12 +40,6 @@ header_pages:
     title: Music
   - url: cgi
     title: CGI
-  - url: vr
-    title: VR
-  - url: ar
-    title: AR
-  - url: vision
-    title: Vision
 
 # Resume Theme
 resume_theme:   default

@@ -1,4 +1,0 @@
----
-layout: vr
-title: VR
----
