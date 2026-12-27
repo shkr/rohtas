@@ -18,7 +18,7 @@ email: shashank31@rocketmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   Thinking
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://www.rohtas.space" # the base hostname & protocol for your site, e.g. http://example.com
 
 # Build settings
 markdown: kramdown
