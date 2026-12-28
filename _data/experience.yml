@@ -22,7 +22,7 @@
 
 - company: <a href="https://hypertrack.com">HyperTrack</a>
   position: Lead Data Scientist
-  duration: September, 2018 &mdash; February, 2019
+  duration: August, 2018 &mdash; February, 2019
   list: >-
     <ul class="resume-item-list">
     <li>Delivery-trip activity segmentation: split each trip into pickup, parking, walking and drop-off from phone motion and activity-sensor data. Wrote <a href="https://www.linkedin.com/pulse/reducing-on-demand-delivery-time-activity-data-shashank-shekhar/"><i>Reducing on-demand delivery time with activity data</i></a>.</li>
