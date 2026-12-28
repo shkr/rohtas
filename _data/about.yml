@@ -2,7 +2,7 @@
 resume_avatar:                  "true"
 resume_name:                    "Shashank Shekhar"
 resume_title:                   "Multimodal models in real deployments: vision and 3D, video-language models, GPUs to edge inference"
-resume_summary:                 "Twelve years building machine-learning systems, ten in the Bay Area. As Chief Data Scientist at RadiusAI I led computer vision deployed into retail operations: detection, multi-object tracking and 3D reconstruction. At HedwigAI I run vision-language models on live camera streams on hardware I build, and replay those deployments as RL environments with verifiable rewards. The research question I care about is whether a model reasons through its modalities or only associates them."
+resume_summary:                 'I build models that have to be right about the physical world. Twelve years in machine learning, ten of them in the Bay Area. At RadiusAI I led computer vision running in live retail stores; at HedwigAI I post-train and RL-tune multimodal models, and most of the work is the learning setup: the data, a reward that can be checked, the environment and the evaluation. My training is in modeling dynamical systems, which shapes how I think about grounding: a robot policy should reason through kinematics and physics, not only associate pixels with words. I want to do this work hands-on, as an individual contributor building multimodal transformers for robot policies.'
 resume_contact_email:           "shashank@hedwigai.com"
 resume_contact_address:         "San Francisco"
 resume_header_intro: "<p>I like to do data analysis</p>"

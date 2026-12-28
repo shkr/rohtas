@@ -1,0 +1,6 @@
+# Sections shown on /resume only, between Summary and Experience.
+- title: 'What I bring'
+  items:
+    - '<b>Multimodal models across many tasks.</b> In a streaming system I built, one natively multimodal model handles several industrial tasks, switched by task profile and not by retraining. CLIP and ViT fine-tuning. Transformers for detection and tracking at RadiusAI.'
+    - '<b>Learning setups.</b> Verifiable rewards, GRPO fine-tuning, deployments replayed as RL environments, and evaluation harnesses that catch where a model asserts what it cannot see.'
+    - '<b>Physics and systems.</b> ODE and stochastic models of dynamical systems (biochemical networks, diffusion and signaling), motion and activity-sensor data, 3D reconstruction. GPUs, Jetson, depth cameras and electronics, from training down to edge inference.'

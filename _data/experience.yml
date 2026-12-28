@@ -1,50 +1,49 @@
 # Jobs. Shown on both /resume and /about.
-- company: <a href="https://www.hedwigai.com">HedwigAI</a>
-  position: Founder &amp; Chief AI Officer
-  duration: 2024 &mdash; present
+- company: '<a href="https://www.hedwigai.com">HedwigAI</a>'
+  position: 'Founder, Multimodal Models &amp; AI Systems'
+  duration: '2024 &mdash; present'
   list: >-
-    <ul class="resume-item-list">
-    <li><b>Streaming video-language system.</b> A natively multimodal 9B model (Qwen3.5, served with vLLM) watches live industrial camera streams. It keeps a running log, raises alerts, answers questions and gives pass/fail verdicts. Runs on-site on a 2&times; RTX 3090 box at 2.2&ndash;2.9 s per 3-second window.</li>
-    <li><b>Deployments become training data.</b> The same code replays labeled recordings as an RL environment with verifiable rewards.</li>
-    <li><b>Fixing grounding failures with mechanism, not prompts.</b> The model asserted things it could not see, such as a bare head when the head was out of frame. I added a full-resolution second look with a per-person bounding-box question. A ticket is filed only when the geometry agrees. This rejected every known false alarm.</li>
-    <li>Deploy vision and language models for clients in power generation, aviation and e-commerce, and distil them into small decision models. A router sends each call to a distilled model or a frontier LLM to cut inference cost.</li>
-    <li>Built a system of record for AI agents, served through an MCP server listed in Claude's Connectors Directory.</li>
+    HedwigAI does post-training and RL tuning: we design the reward and the environment, fine-tune, and distill models small enough to run on a CPU, an edge device or an on-site GPU box.<ul class="resume-item-list">
+    <li><b>One multimodal model, many tasks.</b> Built a system in which a natively multimodal 9B model (Qwen3.5, served with vLLM) watches industrial camera streams. It keeps a running log, raises alerts, answers questions and gives pass/fail verdicts. A task profile, not retraining, switches it between truck-seal inspection, mine and plant safety, and factory workstations. Runs on-site on a 2× RTX 3090 box at 2.2–2.9 s per 3-second window.</li>
+    <li><b>Deployments become learning setups.</b> The same code replays labeled recordings as an RL environment with verifiable rewards.</li>
+    <li><b>Grounding failures fixed with mechanism, not prompts.</b> The model asserted things it could not see, such as a bare head when the head was out of frame. I added a full-resolution second look with a per-person bounding-box question, and a ticket is filed only when the geometry agrees. This rejected all three known false alarms.</li>
+    <li><b>RL-tuned vision model for Chromatic</b> (visual testing platform). A small CPU model (MobileOne-style backbone with set-context attention) groups visual-regression diffs that share one change. Warm-started with supervised training, then fine-tuned with GRPO against a verifiable grouping reward (F1 plus a counterfactual term), on a corpus of about 1.1M historical diffs. Exported to ONNX and shipped as native and WebAssembly binaries, with parity checks between them.</li>
+    <li><b>CLIP and ViT fine-tuning for Chromatic:</b> predicts whether a customer will accept or reject a visual change, combining CLIP embeddings with layout detection.</li>
+    <li><b>Distillation and routing.</b> Distill models for clients in power generation, aviation and e-commerce into small decision models, with a router that sends each call to a distilled model or a frontier LLM. Built a system of record for AI agents, served through an MCP server listed in Claude's Connectors Directory and as a ChatGPT plugin.</li>
     </ul>
 
-- company: RadiusAI
-  position: Chief Data Scientist
-  duration: October, 2019 &mdash; April, 2023
+- company: 'RadiusAI'
+  position: 'Chief Data Scientist'
+  duration: 'October, 2019 &mdash; April, 2023'
   list: >-
     <ul class="resume-item-list">
-    <li>Led data science for enterprise computer vision in retail operations. Transformers, CNNs, RNNs and autoencoders for object detection. Multi-object tracking with discrete optimisation. 3D reconstruction.</li>
-    <li>Joined as Principal Data Scientist (April &ndash; October, 2019).</li>
+    <li>Led data science for RadiusAI's edge computer vision for convenience stores, which runs on the stores' existing security cameras. Joined as Principal Data Scientist (Apr – Oct 2019) and became Chief Data Scientist in Oct 2019.</li>
+    <li>Models: transformers, CNNs, RNNs and autoencoders for object detection; multi-object tracking with discrete optimization; 3D reconstruction.</li>
+    <li>RadiusAI won VentureBeat's AI Innovation Award for Edge AI (2022) and reported a 1,000-location deployment for an enterprise convenience-store chain.</li>
     </ul>
 
-- company: <a href="https://hypertrack.com">HyperTrack</a>
-  position: Lead Data Scientist
-  duration: August, 2018 &mdash; February, 2019
+- company: '<a href="https://hypertrack.com">HyperTrack</a>'
+  position: 'Lead Data Scientist'
+  duration: 'August, 2018 &mdash; February, 2019'
   list: >-
     <ul class="resume-item-list">
     <li>Delivery-trip activity segmentation: split each trip into pickup, parking, walking and drop-off from phone motion and activity-sensor data. Wrote <a href="https://www.linkedin.com/pulse/reducing-on-demand-delivery-time-activity-data-shashank-shekhar/"><i>Reducing on-demand delivery time with activity data</i></a>.</li>
-    <li>Transport-mode classification (subway, car, flight, ferry) from device routes.</li>
-    <li>Scalable pipeline finding places of interest, such as home and work, from the GPS traces of more than 5,000 devices (Scala, Elasticsearch, Docker, Kubernetes).</li>
+    <li>Transport-mode classification (subway, car, flight, ferry) from device routes, and places of interest from the GPS traces of more than 5,000 devices.</li>
     </ul>
 
-- company: <a href="https://amino.com">Amino, Inc.</a>
-  position: Data Scientist
-  duration: April, 2016 &mdash; August, 2018
+- company: '<a href="https://amino.com">Amino, Inc.</a>'
+  position: 'Data Scientist'
+  duration: 'April, 2016 &mdash; August, 2018'
   list: >-
     <ul class="resume-item-list">
-    <li>Led development of machine-learning models for the cost-transparency product in a data science team of 3&ndash;4. Multimodal Bayesian prediction on national healthcare claims (<a href="https://www.linkedin.com/pulse/demystifying-healthcare-costs-canonical-episodes-care-shekhar/">the canonical-episodes method</a>). Sole inventor on two granted US patents from this work.</li>
+    <li>Led model development for the cost-transparency product in a data science team of 3–4: Bayesian prediction on national claims (<a href="https://www.linkedin.com/pulse/demystifying-healthcare-costs-canonical-episodes-care-shekhar/">canonical episodes</a>), sole inventor on two granted US patents. <a href="https://amino.com/blog/how-deep-learning-can-help-us-understand-physician-specialties-from-billions-of-insurance-claims/">Deep learning on billions of claims</a> to infer physician specialties.</li>
     <li>Technical lead on Amino's partnership with Aon, working with senior actuaries and benefits consultants.</li>
-    <li><a href="https://amino.com/blog/how-deep-learning-can-help-us-understand-physician-specialties-from-billions-of-insurance-claims/">Deep learning on billions of insurance claims</a> to infer physician specialties. Facility cost ratings from robust regression across thousands of facilities.</li>
     </ul>
 
-- company: <a href="https://lumiata.com">Lumiata</a>
-  position: Data Scientist, then Lead Data Engineer
-  duration: July, 2014 &mdash; April, 2016
+- company: '<a href="https://lumiata.com">Lumiata</a>'
+  position: 'Data Scientist, then Lead Data Engineer'
+  duration: 'July, 2014 &mdash; April, 2016'
   list: >-
     <ul class="resume-item-list">
-    <li>Led projects in a team of 5&ndash;7 data engineers from January, 2015. Lead engineer on the claims pipeline, which ran graph algorithms on billions of claim files (Spark, Mesos, Akka, Cassandra, Kafka).</li>
-    <li>Medical knowledge graphs and risk models on FHIR health data, including an HCC risk-coding model built from CMS rules.</li>
+    <li>Led projects in a team of 5–7 data engineers from Jan 2015. Lead engineer on the claims pipeline, which ran graph algorithms on billions of claim files. Medical knowledge graphs and risk models on FHIR health data.</li>
     </ul>
